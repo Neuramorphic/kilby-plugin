@@ -1,0 +1,22 @@
+{
+  "name": "kilby",
+  "version": "1.0.0",
+  "description": "Deploy, run and fix web apps, workers and Postgres databases on Kilby: read logs, ship from GitHub, add domains, roll back and see metrics.",
+  "author": {
+    "name": "Neuramorphic, Inc.",
+    "email": "support@neuramorphic.ai"
+  },
+  "homepage": "https://onkilby.com/docs/ai-apps",
+  "keywords": [
+    "deploy",
+    "hosting",
+    "cloud",
+    "postgres",
+    "logs",
+    "devops",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "repository": "https://github.com/Neuramorphic/kilby-plugin",
+  "license": "MIT"
+}
